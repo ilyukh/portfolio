@@ -1,0 +1,40 @@
+:root{
+    --ink:#1c1c1e; --muted:#5b5b60; --line:#e4e4e8; --bg:#fbfbfd; --card:#ffffff;
+    --accent:#2b6a4f; --accent-ink:#1f4d39;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  header{padding:56px 0 32px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:10px}
+  h1{font-size:32px;line-height:1.2;font-weight:700;max-width:640px}
+  .lead{margin-top:14px;font-size:16px;color:var(--muted);max-width:640px}
+  .lead b{color:var(--ink);font-weight:600}
+
+  .works{display:grid;grid-template-columns:1fr;gap:32px;padding:40px 0 8px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:1fr;transition:box-shadow .2s ease}
+  .card:hover{box-shadow:0 6px 24px rgba(0,0,0,.07)}
+  .shot{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+  .body{padding:22px 24px 24px}
+  .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+  .tag{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+  .tag.done{background:var(--accent);border-color:var(--accent);color:#fff}
+  .card h2{font-size:20px;font-weight:700;margin-bottom:8px}
+  .card p{font-size:14.5px;color:var(--muted);margin-bottom:16px}
+  .open{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600;color:var(--accent-ink);text-decoration:none;border:1.5px solid var(--accent);border-radius:10px;padding:10px 18px;transition:background .15s ease}
+  .open:hover{background:#eef5f1}
+  .open svg{flex:none}
+  .num{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+  footer{border-top:1px solid var(--line);margin-top:40px;padding:32px 0 48px;font-size:14px;color:var(--muted)}
+  footer a{color:var(--accent-ink);font-weight:600;text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  footer .row{display:flex;gap:24px;flex-wrap:wrap;align-items:center}
+
+  @media(min-width:760px){
+    .card{grid-template-columns:300px 1fr}
+    .shot{border-bottom:none;border-right:1px solid var(--line);object-fit:cover;height:100%}
+    h1{font-size:38px}
+  }
